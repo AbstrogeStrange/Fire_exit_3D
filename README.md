@@ -2,6 +2,15 @@
 
 A Unity 6 first-person hospital evacuation game prototype. Players navigate a hospital, find an exit, avoid spreading fire zones, and follow a dynamically updated safe route.
 
+## Team members
+
+- R TULU REDDY
+- BADAL MAJHI
+
+## Mentors
+
+- DR. NIRANJAN PANIGRAHI
+
 ## Requirements
 
 - Unity 6000.6.9f1
